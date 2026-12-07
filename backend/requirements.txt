@@ -1,0 +1,12 @@
+# Pinned Python dependencies for the attrition backend + ML pipeline.
+# Verified against Python 3.15.2 on Windows (the environment this was built in).
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+python-multipart==0.0.34
+pandas==3.1.2
+numpy==2.5.4
+scikit-learn==1.9.1
+xgboost==3.4.1
+shap==0.54.1
+joblib==1.6.0

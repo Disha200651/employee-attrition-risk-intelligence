@@ -1,0 +1,11 @@
+@"
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+frontend/node_modules/
+frontend/dist/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

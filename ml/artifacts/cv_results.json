@@ -1,0 +1,85 @@
+{
+  "Logistic Regression": {
+    "best_params": {
+      "C": 0.1
+    },
+    "best_cv_roc_auc": 0.8313,
+    "roc_auc_mean": 0.8313,
+    "roc_auc_std": 0.0293,
+    "f1_mean": 0.4919,
+    "f1_std": 0.0338,
+    "precision_mean": 0.371,
+    "recall_mean": 0.7368,
+    "folds": [
+      0.8037,
+      0.8165,
+      0.852,
+      0.8786,
+      0.8056
+    ]
+  },
+  "Decision Tree": {
+    "best_params": {
+      "max_depth": 4,
+      "min_samples_leaf": 40
+    },
+    "best_cv_roc_auc": 0.7241,
+    "roc_auc_mean": 0.7241,
+    "roc_auc_std": 0.0225,
+    "f1_mean": 0.4107,
+    "f1_std": 0.0272,
+    "precision_mean": 0.309,
+    "recall_mean": 0.6211,
+    "folds": [
+      0.7291,
+      0.705,
+      0.7342,
+      0.7578,
+      0.6942
+    ]
+  },
+  "Random Forest": {
+    "best_params": {
+      "max_depth": null,
+      "min_samples_leaf": 2,
+      "n_estimators": 400
+    },
+    "best_cv_roc_auc": 0.8082,
+    "roc_auc_mean": 0.8082,
+    "roc_auc_std": 0.0266,
+    "f1_mean": 0.4785,
+    "f1_std": 0.078,
+    "precision_mean": 0.5898,
+    "recall_mean": 0.4158,
+    "folds": [
+      0.7847,
+      0.7852,
+      0.8325,
+      0.8478,
+      0.7909
+    ]
+  },
+  "XGBoost": {
+    "best_params": {
+      "colsample_bytree": 1.0,
+      "learning_rate": 0.1,
+      "max_depth": 2,
+      "n_estimators": 300,
+      "subsample": 0.8
+    },
+    "best_cv_roc_auc": 0.8172,
+    "roc_auc_mean": 0.8172,
+    "roc_auc_std": 0.0167,
+    "f1_mean": 0.5526,
+    "f1_std": 0.0544,
+    "precision_mean": 0.5194,
+    "recall_mean": 0.6,
+    "folds": [
+      0.8183,
+      0.8112,
+      0.8393,
+      0.8275,
+      0.7896
+    ]
+  }
+}
